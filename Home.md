@@ -8,3 +8,7 @@ Turn a student's worksheet or study guide (photos, notes, text) into a study gam
 - XP, levels, streaks, a 3D tower that grows with each right answer, and a "review before the test" list at the end.
 
 Pages: [[Getting started]] · [[Deck format]] · [[Learning design]]
+
+## Works with
+
+How studywright fits with other plugins, and why each pair is worth installing together: [Works with](Works-with).
