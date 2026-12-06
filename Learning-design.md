@@ -1,5 +1,3 @@
-# Learning design
-
 - Retrieval practice: the game asks; it never just shows.
 - Immediate feedback with the reason, right or wrong.
 - Mastery: a miss is requeued until answered right.

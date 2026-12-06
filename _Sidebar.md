@@ -1,1 +1,1 @@
-[[Home]] · [[Getting started]] · [[Deck format]] · [[Learning design]] · [[Works with]]
+[Home](Home) · [Getting started](Getting-started) · [Install Python](Install-Python) · [Troubleshooting](Troubleshooting) · [Deck format](Deck-format) · [Learning design](Learning-design) · [Works with](Works-with)

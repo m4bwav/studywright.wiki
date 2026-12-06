@@ -1,5 +1,3 @@
-# Deck format
-
 A deck is JSON: `id`, `title`, `subject`, `accent` (colour), `intro`, `questions`.
 
 Multiple choice (choices are shuffled; `answer` is the index of the right one):
